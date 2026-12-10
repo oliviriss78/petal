@@ -212,7 +212,7 @@
         <section class="order container py-5" id="order">
             <h2 class="mb-4">Замовлення букета</h2>
 
-            <form class="row g-3" action="#" method="post">
+            <form class="row g-3" id="order-form">
                 <div class="col-12 col-md-6">
                     <label for="name" class="form-label">Ваше ім'я</label>
                     <input type="text" class="form-control"
@@ -290,6 +290,11 @@
             <div id="cart-items">
                 <p class="text-muted">Ваш кошик поки порожній.</p>
             </div>
+
+            <button type="button" class="btn btn-primary w-100 mt-4"
+                    id="checkout-btn" disabled>
+                Оформити замовлення
+            </button>
         </div>
 
     </div>

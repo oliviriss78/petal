@@ -3,6 +3,7 @@
 const buttons = document.querySelectorAll(".add-to-cart");
 const cartItems = document.getElementById("cart-items");
 const cartCount = document.getElementById("cart-count");
+const checkoutBtn = document.getElementById("checkout-btn");
 
 let count = 0;
 
@@ -33,6 +34,7 @@ buttons.forEach(function (button) {
 
         count++;
         cartCount.textContent = count;
+        checkoutBtn.disabled = false;
 
         // Видалення букета з кошика
         item.querySelector(".btn-close").addEventListener("click", function () {
@@ -44,7 +46,40 @@ buttons.forEach(function (button) {
             if (count === 0) {
                 cartItems.innerHTML =
                     '<p class="text-muted">Ваш кошик поки порожній.</p>';
+
+                checkoutBtn.disabled = true;
             }
         });
     });
+});
+
+// Перехід до форми замовлення
+checkoutBtn.addEventListener("click", function () {
+    const panel = document.getElementById("cartPanel");
+    const cart = bootstrap.Offcanvas.getInstance(panel);
+
+    cart.hide();
+
+    document.getElementById("order").scrollIntoView({
+        behavior: "smooth"
+    });
+});
+
+// Обробка форми замовлення
+const orderForm = document.getElementById("order-form");
+
+orderForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    alert("Дякуємо! Ваше замовлення оформлено.");
+
+    orderForm.reset();
+
+    count = 0;
+    cartCount.textContent = count;
+
+    cartItems.innerHTML =
+        '<p class="text-muted">Ваш кошик поки порожній.</p>';
+
+    checkoutBtn.disabled = true;
 });

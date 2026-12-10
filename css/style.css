@@ -253,3 +253,10 @@ h3 {
     .cart-item .btn-close {
         flex-shrink: 0;
     }
+
+.btn-primary:disabled {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-on-accent);
+    opacity: 0.4;
+}
