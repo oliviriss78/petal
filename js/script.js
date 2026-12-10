@@ -71,6 +71,11 @@ const orderForm = document.getElementById("order-form");
 orderForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
+    if (count === 0) {
+        alert("Ваш кошик порожній. Спочатку оберіть букет.");
+        return;
+    }
+
     alert("Дякуємо! Ваше замовлення оформлено.");
 
     orderForm.reset();
