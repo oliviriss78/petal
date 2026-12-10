@@ -1,0 +1,214 @@
+<!-- Луговська О.О. ПІ-251 --> 
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Квіткова студія Petal. Замовлення букетів</title>
+    <meta name="description" content="Свіжі букети та подарункові набори від
+		  квіткової студії Petal. Збираємо щодня й доставляємо по місту.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""> 
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css"> 
+
+</head>
+
+    <body>
+        <header class="sticky-top">
+            <nav class="navbar navbar-expand-lg ">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">🌸 Petal</a>
+
+                    <button class="navbar-toggler" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#menu"
+                            aria-controls="menu"
+                            aria-expanded="false"
+                            aria-label="Відкрити меню">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#catalog">Каталог</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#delivery">Доставка</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contacts">Контакти</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav> 
+        </header>
+
+        <main>
+            <section class="hero py-5 d-flex align-items-center" id="hero">
+                <div class="container text-center text-md-start">
+                    <p class="text-uppercase text-muted mb-2">Квіткова студія</p>
+                    <h1 class="display-5 fw-bold mb-3">Свіжі букети для кожного настрою</h1>
+                    <p class="lead mb-4">Збираємо щодня зі свіжих квітів і доставляємо по місту.</p>
+                    <a class="btn btn-primary" href="#catalog">Обрати букет</a>
+                </div>
+            </section>
+
+            <section class="catalog container py-5" id="catalog">
+                <h2 class="mb-4">Каталог букетів</h2>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm p-4">
+                            <img src="images/tulips.png" class="card-img-top rounded-4"
+                                 alt="Букет із білих і фіолетових тюльпанів у біло-ліловому папері">
+
+                            <div class="card-body d-flex flex-column px-0 pb-0 pt-4">
+                                <h3 class="card-title h5">Білі та фіолетові тюльпани</h3>
+                                <p class="card-text text-muted">35 свіжих тюльпанів в упакуванні. Ніжний весняний подарунок.</p>
+                                <p class="text-primary mt-auto mb-3">3 000 грн</p>
+                                <a href="#order" class="btn btn-primary">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm p-4">
+                            <img src="images/peonies.png" class="card-img-top rounded-4"
+                                 alt="Букет із ніжно-рожевих півоній у рожевому папері зі стрічкою">
+
+                            <div class="card-body d-flex flex-column px-0 pb-0 pt-4">
+                                <h3 class="card-title h5">Ніжні півонії</h3>
+                                <p class="card-text text-muted">Одинадцять пишних ніжно-рожевих півоній. Підійде на день народження чи річницю.</p>
+                                <p class="text-primary mt-auto mb-3">2 200 грн</p>
+                                <a href="#order" class="btn btn-primary">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm p-4">
+                            <img src="images/roses.png" class="card-img-top rounded-4"
+                                 alt="Великий букет червоних троянд з евкаліптом у білому папері">
+
+                            <div class="card-body d-flex flex-column px-0 pb-0 pt-4">
+                                <h3 class="card-title h5">Класичні троянди</h3>
+                                <p class="card-text text-muted">Букет з 51 червоної троянди і евкаліпта. Класика, яка завжди доречна.</p>
+                                <p class="text-primary mt-auto mb-3">6 600 грн</p>
+                                <a href="#order" class="btn btn-primary">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="delivery container py-5" id="delivery">
+                <h2 class="mb-4">Умови доставки</h2>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle caption-top">
+                        <caption>Вартість і терміни доставки за районами</caption>
+                        <thead>
+                            <tr>
+                                <th>Район</th>
+                                <th>Вартість</th>
+                                <th>Термін</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Центр міста</td>
+                                <td>100 грн</td>
+                                <td>до 2 годин</td>
+                            </tr>
+                            <tr>
+                                <td>Інші райони</td>
+                                <td>150 грн</td>
+                                <td>до 3 годин</td>
+                            </tr>
+                            <tr>
+                                <td>Передмістя</td>
+                                <td>250 грн</td>
+                                <td>протягом дня</td>
+                            </tr>
+                            <tr>
+                                <td>Самовивіз зі студії</td>
+                                <td>безкоштовно</td>
+                                <td>за 30 хвилин</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="order container py-5" id="order">
+                <h2 class="mb-4">Замовлення букета</h2>
+
+                <form class="row g-3" action="#" method="post">
+                    <div class="col-12 col-md-6">
+                        <label for="name" class="form-label">Ваше ім'я</label>
+                        <input type="text" class="form-control"
+                               id="name" name="name"
+                               placeholder="Марія" required>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label for="phone" class="form-label">Телефон</label>
+                        <input type="tel" class="form-control"
+                               id="phone" name="phone"
+                               placeholder="+380 50 123 45 67" required>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="delivery-type" class="form-label">Спосіб отримання</label>
+                        <select class="form-select" id="delivery-type" name="delivery-type">
+                            <option value="delivery">Доставка</option>
+                            <option value="pickup">Самовивіз</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="comment" class="form-label">Коментар до замовлення</label>
+                        <textarea class="form-control" id="comment"
+                                  name="comment" rows="4"
+                                  placeholder="Побажання до букета, адреса, час"></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">
+                            Оформити замовлення
+                        </button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer class="site-footer py-4" id="contacts">
+            <div class="container">
+                <div class="row g-3 text-center align-items-center">
+                    <div class="col-12 col-md-4">
+                        <p class="mb-0">Petal. Квіткова студія, 2026</p>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <address class="mb-0">вул. Квіткова, 10</address>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <p class="mb-0">
+                            <a href="tel:+380501234567" class="text-decoration-none">
+                                +380 50 123 45 67
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    </body>
+    </html>
