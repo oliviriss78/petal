@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oliviriss78.github.io/petal/sitemap.xml
