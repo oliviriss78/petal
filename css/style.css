@@ -61,7 +61,7 @@ h3 {
     background-image: 
         linear-gradient( 
         rgba(255, 249, 249, 0.85), rgba(255, 249, 249, 0.85) ), 
-        url('../images/baner.png');
+        url('../images/baner.webp');
     background-size: cover;
     background-position: center;
 }
