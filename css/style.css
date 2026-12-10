@@ -213,3 +213,16 @@ h3 {
             transform: none;
         }
 }
+/* Кошик */
+.offcanvas {
+    --bs-offcanvas-bg: var(--color-bg);
+    --bs-offcanvas-color: var(--color-text);
+}
+
+.offcanvas-header {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.offcanvas-title {
+    font-size: var(--fs-h3);
+}
